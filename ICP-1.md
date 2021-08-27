@@ -16,4 +16,7 @@ I have created the one more branch with Branch in the existing repository Demo
 
 Created the demo.html file in the Demo folder and that was pushed to the GitHub using the GitHub desktop application
 
+![](https://github.com/sontinenivinay/demo/blob/main/screenshots/initial%20code.png)
+
 Then i have made some changes to the existing code
+
