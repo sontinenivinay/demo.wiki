@@ -20,3 +20,18 @@ Created the demo.html file in the Demo folder and that was pushed to the GitHub 
 
 Then i have made some changes to the existing code
 
+![](https://github.com/sontinenivinay/demo/blob/main/screenshots/changes%20in%20intial%20code.png)
+
+Now i created the push request to upload the updated code file to the sub Branch and not to the main branch
+
+![](https://github.com/sontinenivinay/demo/blob/main/screenshots/push%20request.png)
+
+Now i done the new pull request so that i can send the updated code to the main branch.
+
+![](https://github.com/sontinenivinay/demo/blob/main/screenshots/pull%20request.png)
+
+![](https://github.com/sontinenivinay/demo/blob/main/screenshots/merge%20request.png)
+
+Finally the updated file was able to see in the main branch after successful completion of the merge 
+
+![](https://github.com/sontinenivinay/demo/blob/main/screenshots/changes%20in%20master.png) 
