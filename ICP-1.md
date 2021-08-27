@@ -6,4 +6,10 @@ I have installed the Webstrom in my local machine and created the new project an
 
 Created the GItHub account and clone that account to my local machine also created the directories to the repository.
 
-I have added the new file to Git repository in the local Git directory
+After that I have added the new file to Git repository in the local Git directory
+
+![](https://github.com/sontinenivinay/demo/blob/main/screenshots/files%20in%20git%20local.png)
+
+I have created the one more branch with Branch in the existing repository Demo
+
+
