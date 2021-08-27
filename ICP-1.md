@@ -12,4 +12,8 @@ After that I have added the new file to Git repository in the local Git director
 
 I have created the one more branch with Branch in the existing repository Demo
 
+![](https://github.com/sontinenivinay/demo/blob/main/screenshots/brach%20creation.png)
 
+Created the demo.html file in the Demo folder and that was pushed to the GitHub using the GitHub desktop application
+
+Then i have made some changes to the existing code
